@@ -1,4 +1,4 @@
-# Motion Direction Handoff
+# Motion Direction Handoff by Hanzla
 
 Turn a director's motion concept into a handoff with clear build decisions and revision points.
 
