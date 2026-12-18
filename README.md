@@ -1,6 +1,6 @@
 # Motion Direction Handoff by Hanzla
 
-Turn a director's motion concept into a handoff with clear build decisions and revision points.
+Turn a motion concept into shot timings, build decisions and actionable revision notes.
 
 Created by **Hanzla Madni**, Creative Director. [@hunny46](https://github.com/hunny46)
 
@@ -11,3 +11,7 @@ Clone this repository or download its ZIP. Copy the folder into your Codex skill
 ## Companion workflow
 
 [Motion Brief Builder](motion-brief-builder.md)
+
+## Example
+
+`S04: hold the result card 12 more frames so viewers can read the second value.`
